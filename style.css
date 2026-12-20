@@ -1,0 +1,538 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    min-height: 85px;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #252b40;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+header h1 span {
+    color: #8291ff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #c5cbe0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8291ff;
+}
+
+
+/* Professional Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 8%;
+
+    background: rgba(11, 16, 32, 0.92);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+header nav a {
+    color: #dce2f5;
+    text-decoration: none;
+
+    margin-left: 25px;
+
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #8291ff;
+}
+
+
+
+
+
+
+
+
+/* HERO */
+.hero {
+    min-height: 650px;
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.tagline {
+    color: #8291ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: clamp(38px, 6vw, 68px);
+    max-width: 850px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h2 span {
+    color: #8291ff;
+}
+
+.hero-description {
+    color: #aab1c5;
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+/* BUTTON */
+.primary-button {
+    display: inline-block;
+    background: #6478ff;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #8291ff;
+    transform: translateY(-3px);
+}
+
+
+/* Button Effects */
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(101, 117, 255, 0.25);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+
+
+
+/* SERVICES */
+.services {
+    padding: 100px 8%;
+    text-align: center;
+    background: #10172b;
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* Service Card Effects */
+
+.service-card {
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #6575ff;
+
+    box-shadow: 0 12px 30px rgba(101, 117, 255, 0.15);
+}
+
+.service-card h3 {
+    color: #a5b0ff;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #aab1c5;
+}
+
+/* ABOUT */
+.about {
+    padding: 110px 15%;
+    text-align: center;
+}
+
+.about h2 {
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.about > p:last-child {
+    color: #aab1c5;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* CONTACT */
+
+/* Contact Section */
+
+.contact {
+    padding: 90px 20px;
+    text-align: center;
+    background: #10182b;
+}
+
+.contact h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.contact-description {
+    color: #aab2c8;
+    margin-bottom: 35px;
+}
+
+#contactForm {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    text-align: left;
+    background: #141d33;
+    border: 1px solid #303b5b;
+    border-radius: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+#contactForm .form-group {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+#contactForm label {
+    display: block;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#contactForm input,
+#contactForm select,
+#contactForm textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #303b5b;
+    border-radius: 7px;
+    background: #19223a;
+    color: white;
+    font-size: 15px;
+}
+
+#contactForm textarea {
+    resize: vertical;
+}
+
+
+#contactForm button {
+    display: block;
+    width: 100%;
+    padding: 15px 25px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #6575ff, #825cff);
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+#contactForm button:hover {
+    background: linear-gradient(135deg, #8291ff, #987aff);
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px rgba(101, 117, 255, 0.3);
+}
+
+#contactForm button:active {
+    transform: translateY(-1px);
+}
+
+
+#formMessage {
+    margin-top: 15px;
+    text-align: center;
+    color: #8291ff;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    #contactForm {
+        padding: 22px;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 70px 20px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services h2,
+    .about h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .about {
+        padding: 80px 25px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+
+
+
+/* Mobile navigation button */
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+
+    header nav.active {
+        display: flex;
+    }
+}
+
+
+
+
+/* Advanced Website Cost Estimator */
+
+.calculator {
+    padding: 90px 20px;
+    text-align: center;
+    background: #0b1020;
+}
+
+.calculator h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.calculator-description {
+    color: #aab2c8;
+    margin-bottom: 35px;
+}
+
+.calculator-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    text-align: left;
+    background: #141d33;
+    border: 1px solid #303b5b;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group > label {
+    display: block;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.form-group select,
+.form-group input[type="number"] {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #303b5b;
+    background: #19223a;
+    color: white;
+    font-size: 15px;
+}
+
+.feature-option {
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #19223a;
+    border-radius: 8px;
+    color: #dce2f5 !important;
+    font-weight: normal !important;
+    cursor: pointer;
+}
+
+.feature-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #6575ff;
+}
+
+.calculator-card button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #6575ff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calculator-card button:hover {
+    background: #8291ff;
+}
+
+.price-display {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    background: #0b1020;
+}
+
+.price-display p {
+    color: #aab2c8;
+}
+
+.price-display h3 {
+    color: #2ded13;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+#priceBreakdown {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .calculator h2 {
+        font-size: 28px;
+    }
+
+    .calculator-card {
+        padding: 22px;
+    }
+}
+
