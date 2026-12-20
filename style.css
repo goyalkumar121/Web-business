@@ -189,6 +189,18 @@ button:active {
     gap: 25px;
 }
 
+.services-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
 
 /* Service Card Effects */
 
@@ -196,6 +208,11 @@ button:active {
     transition: transform 0.3s ease,
                 border-color 0.3s ease,
                 box-shadow 0.3s ease;
+}
+
+.service-card {
+    flex: 1 1 280px;
+    max-width: 350px;
 }
 
 .service-card:hover {
@@ -412,6 +429,21 @@ button:active {
     header nav.active {
         display: flex;
     }
+}
+
+
+@media (max-width: 768px) {
+
+    .services-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
 }
 
 
